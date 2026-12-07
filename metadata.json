@@ -1,0 +1,6 @@
+{
+  "name": "Acorda, Tigrão! — Simulação Educativa",
+  "description": "Protótipo interativo educativo voltado à conscientização sobre os riscos e danos do vício em apostas, com dinheiro 100% fictício e etapas finitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
